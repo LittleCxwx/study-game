@@ -1,6 +1,8 @@
 # Study_Game
 
-一个基于 Godot 4.7 开发的俯视角射击生存小游戏，灵感来自《星露谷物语》中的《草原之王之旅》（Journey of the Prairie King）。
+一个基于 Godot 4.7 开发的俯视角射击生存小游戏，灵感来自《明日方舟》。
+
+感谢 Bilibili UP主 [Voidmatrix](https://space.bilibili.com/3959880) 的视频教程：[BV1UQRwBoEiy](https://www.bilibili.com/video/BV1UQRwBoEiy)
 
 ## 玩法
 
