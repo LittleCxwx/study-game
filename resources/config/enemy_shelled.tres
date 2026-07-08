@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EnemyConfig" format=3 uid="uid://cobllb6n3iqxf"]
+
+[ext_resource type="SpriteFrames" uid="uid://b6sc5i4ihhhpr" path="res://resources/animation/enemy_shelled.tres" id="1_7hcef"]
+[ext_resource type="Script" uid="uid://dtf7oq4rnph8u" path="res://resources/config/pickup_config.gd" id="1_ax6jx"]
+[ext_resource type="Resource" uid="uid://8m7o772xg16y" path="res://resources/config/pickup_speed.tres" id="2_7hcef"]
+[ext_resource type="Resource" uid="uid://dici8b5ok24wf" path="res://resources/config/pickup_rapid.tres" id="3_7rafb"]
+[ext_resource type="Resource" uid="uid://d0uj40brf0amg" path="res://resources/config/pickup_spiral.tres" id="4_jot1f"]
+[ext_resource type="Script" uid="uid://dq7ntx1yoim2m" path="res://resources/config/enemy_config.gd" id="5_jilfn"]
+
+[resource]
+script = ExtResource("5_jilfn")
+enemy_type = 1
+display_name = "带壳敌人"
+max_health = 6
+move_speed = 10.0
+collision_radius = 10.0
+enemy_frames = ExtResource("1_7hcef")
+metadata/_custom_type_script = "uid://dq7ntx1yoim2m"

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c6yxab3p3qjxv"]
+
+[ext_resource type="Script" uid="uid://011abyi412jy" path="res://scene/bullet.gd" id="1_xw300"]
+[ext_resource type="Texture2D" uid="uid://b18d4bdmlcokl" path="res://resources/texture/道具ui.png" id="2_m2l4i"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cvjd2"]
+atlas = ExtResource("2_m2l4i")
+region = Rect2(22, 23, 4, 4)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_i5ydi"]
+radius = 3.0
+
+[node name="Bullet" type="Area2D" unique_id=2074825692]
+collision_layer = 16
+script = ExtResource("1_xw300")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1719353959]
+texture = SubResource("AtlasTexture_cvjd2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=304639900]
+shape = SubResource("CircleShape2D_i5ydi")
